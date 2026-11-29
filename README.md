@@ -45,7 +45,6 @@ mindset:   "Curious & jack-of-all-trades"
 ### 📊 GitHub Stats
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=david6694&show_icons=true&bg_color=0d1117&title_color=00f5d4&icon_color=f72585&text_color=c9d1d9&border_color=7b2cbf&hide_rank=false" alt="GitHub Stats" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=david6694&layout=compact&bg_color=0d1117&title_color=00f5d4&text_color=c9d1d9&border_color=7b2cbf" alt="Top Languages" />
 </div>
 
