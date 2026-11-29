@@ -1,7 +1,7 @@
 <div align="center">
 
   <!-- Banner Neon -->
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:7b2cbf,100:00f5d4&height=200&section=header&text=software Developper&fontSize=50&fontColor=0d7a0a&animation=fadeIn&fontAlignY=50" width="100%" alt="David Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:7b2cbf,100:00f5d4&height=200&section=header&text=softwareDevelopper&fontSize=50&fontColor=0d7a0a&animation=fadeIn&fontAlignY=50" width="100%" alt="David Banner" />
 
   <!-- Typing SVG -->
   <a href="https://git.io/typing-svg">
