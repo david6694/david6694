@@ -5,7 +5,7 @@
 
   <!-- Typing SVG -->
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=00F5D4&center=true&vCenter=true&width=600&lines=Fan+of+Embedded+Tech+%26+IoT;Developing+mostly+in+Python+%F0%9F%90%8D;Exploring+C+under+the+bonnet+%E2%9A%99%EF%B8%8F;Running+on+Linux+%26+WSL+%F0%9F%90%A7" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=00F5D4&center=true&vCenter=true&width=600&lines=Fan+of+Embedded+Tech+%26+IoT;Developing+mostly+in+Python+%F0%9F%90%8D;Running+on+Linux+%26+WSL+%F0%9F%90%A7" alt="Typing SVG" />
   </a>
 
   <br /><br />
